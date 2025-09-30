@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "206821317917",
+    "project_id": "projet-dev-dbfed",
+    "storage_bucket": "projet-dev-dbfed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206821317917:android:b1fb865282c77d749a95f4",
+        "android_client_info": {
+          "package_name": "com.example.projet_controle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB035gLSStPp6Z7l3o6tygXvm1YSisi1QY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
